@@ -1,0 +1,1 @@
+Link para a versão 1 do protótipo - Figma: https://www.figma.com/file/ERRyuIREcsxS8kbVVuCRpT/iChurras---Lab---Engenharia-de-Software---06D11?node-id=0%3A1
