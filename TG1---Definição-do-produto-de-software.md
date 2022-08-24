@@ -1,6 +1,6 @@
 ## Requisitos
 
-![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/TG1%20-%20Requisitos.png)
+![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/TG1%20-%20Requisitos%20-%20v2.png)
 
 ## Protótipo - Figma
 - Link para a versão 1 do protótipo - Figma: https://www.figma.com/file/ERRyuIREcsxS8kbVVuCRpT/iChurras---Lab---Engenharia-de-Software---06D11?node-id=0%3A1
