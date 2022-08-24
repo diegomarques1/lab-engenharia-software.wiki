@@ -25,8 +25,8 @@
 
 ### Diagrama de sequência do caso de uso "Realizar Pedido"
 
-![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/DiagramaSequencia%20-%20RealizarPedido.png)
+![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/DiagramaSequencia%20-%20RealizarPedido%20-%20v2.png)
 
 ### Diagrama de sequência do caso de uso "Acompanhar Pedido"
 
-![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/DiagramaSequencia%20-%20AcompanharPedido.png)
+![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/DiagramaSequencia%20-%20AcompanharPedido%20-%20v2.png)
