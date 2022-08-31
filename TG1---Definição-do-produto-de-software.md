@@ -30,3 +30,25 @@
 ### Diagrama de sequência do caso de uso "Acompanhar Pedido"
 
 ![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/DiagramaSequencia%20-%20AcompanharPedido%20-%20v2.png)
+
+## Arquitetura
+
+![ScreenShot](https://github.com/diegomarques1/lab-engenharia-software/blob/main/Arquitetura%20-%20v1.png)
+
+## Tecnologias
+
+As ferramentas que provavelmente serão utilizadas são:
+
+### Confirmadas
+
+Linguagens de programação: C#, HTML, CSS.
+
+Banco de dados: SQL Server.
+
+Framework para web .NET: ASP.NET.
+
+### Em análise
+
+Linguagem de programação: Javascript.
+
+APIs: API Consulta CEP, Maps JS API e possivelmente outras.
